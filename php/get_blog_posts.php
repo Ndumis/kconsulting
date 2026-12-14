@@ -16,7 +16,7 @@ try {
         excerpt        TEXT,
         content        LONGTEXT,
         featured_image VARCHAR(500) DEFAULT NULL,
-        author         VARCHAR(100) DEFAULT,
+        author         VARCHAR(100) DEFAULT NULL,
         category       VARCHAR(100) DEFAULT NULL,
         tags           VARCHAR(500) DEFAULT NULL,
         read_time      INT          DEFAULT 5,
@@ -102,5 +102,5 @@ try {
 
 } catch (Exception $e) {
     error_log('Blog posts error: ' . $e->getMessage());
-    echo json_encode(['success' => false, 'posts' => [], 'total' => 0]);
+    echo json_encode(['success' => false, 'errors' => [$e->getMessage()], 'total' => 0]);
 }

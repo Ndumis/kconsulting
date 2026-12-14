@@ -24,6 +24,8 @@ $pages = [
     ['loc' => '/contact.html', 'priority' => '0.7', 'changefreq' => 'monthly'],
     ['loc' => '/privacy-policy.html', 'priority' => '0.3', 'changefreq' => 'yearly'],
     ['loc' => '/cookie.html', 'priority' => '0.3', 'changefreq' => 'yearly'],
+    ['loc' => '/terms.html', 'priority' => '0.3', 'changefreq' => 'yearly'],
+    ['loc' => '/refund-policy.html', 'priority' => '0.3', 'changefreq' => 'yearly'],
 ];
 
 // Start XML output
